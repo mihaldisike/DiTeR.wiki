@@ -1,2 +1,13 @@
 # New Server from scratch running directly lxd/lxc
-## configure to initialise DiTeR
+##Base configure to initialize DiTeR
+Automate running the program in localhost (option that should be evaluated and changed)
+Install Nginx
+Intall PHP
+Insert php scripts in folder and then continue from the web
+
+##Install Lxd/Lxc 
+Automate Containers code
+Configure Nginx to communicate with Lxd/Lxc
+Let
+
+# Email Server : pending
