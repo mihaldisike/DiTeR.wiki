@@ -3,6 +3,8 @@ https://en.opensuse.org/LXD
 zypper in -n lxd lxc attr
 systemctl start lxc.service
 systemctl enable lxc.service
+systemctl enable lxd
+systemctl start lxd
 ```
 rclxd start
 
