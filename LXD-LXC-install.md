@@ -16,7 +16,7 @@ all default are ok, we just do not care about ipv6 at this moment
 
 #we base on the current 15.5 
 
-`lxc launch images:fffa4781cc02 container2`
+`lxc launch images:c85bf2a77569 container2`
 
 #execute inside the container
 
