@@ -12,6 +12,16 @@ systemctl start lxd
 
 all default are ok, we just do not care about ipv6 at this moment
 
+
+########September 2023
+the default of the firewall are BROKEN!
+
+#we only run php so is ok, but in theory we should use another one where the machine are more isolated
+`firewall-cmd --permanent --zone=trusted --add-interface=lxdbr0`
+#this specific operation REQUIRES a full restart, not just a normal reload
+`firewall-cmd --list-all-zones`
+
+
 #show available image
 
 `lxc image list images: | grep -i 'opensuse' | grep x86_64 | grep CONTAINER`
