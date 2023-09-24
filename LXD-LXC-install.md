@@ -6,9 +6,9 @@ systemctl enable lxc.service
 systemctl enable lxd
 systemctl start lxd
 ```
-rclxd start
 
-lxd init #how to run this in auto ?
+
+`lxd init` #how to run this in auto ?
 
 all default are ok, we just do not care about ipv6 at this moment
 
