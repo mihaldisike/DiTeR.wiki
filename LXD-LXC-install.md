@@ -51,6 +51,7 @@ https://discuss.linuxcontainers.org/t/setup-bridge-networking-with-firewalld/149
 # additional postfix
 ```
 zypper -n in postfix lmdb
+cd /etc/postfix
 postmap relay
 postfix start
 postfix enbale
@@ -58,3 +59,4 @@ postfix enbale
 ```
 
 remember to allow to trust mynetwork
+remember inet interfaces all
