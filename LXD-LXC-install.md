@@ -33,3 +33,10 @@ the default of the firewall are BROKEN!
 #execute inside the container
 
 `lxc exec container2 bash`
+
+
+
+# additional link
+#### confirm is enought to use the trusted zone
+https://discuss.linuxcontainers.org/t/setup-bridge-networking-with-firewalld/14952
+
