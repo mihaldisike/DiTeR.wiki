@@ -4,7 +4,7 @@ prendi tutte le righe che non sono un commento, a volte invece di editare un fil
 
 
 Un altro metodo è tramite il comando patch ed avendo un file diff del tipo
-```INI
+```ini
 diff --git a/postfix/main.cf b/postfix/main.cf
 index ada6912..6b2cc36 100644
 --- a/postfix/main.cf
