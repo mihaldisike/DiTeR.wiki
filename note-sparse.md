@@ -21,3 +21,27 @@ index ada6912..6b2cc36 100644
 ```
 
 patch < pEdit.diff 
+
+
+-------------------------------
+nel container cambiare
+
+maillog_file = /var/log/postfix.log
+relayhost = 10.41.190.1
+#forse non è necessario, ma meglio mettere un hostname configurato
+myhostname suse1
+
+
+nel server invece cambiare
+
+#per accettare traffico dalla sottorete
++mynetworks = 168.100.189.0/28, 127.0.0.0/8, 10.0.0.0/8
+
+#per ascoltare sulla rete virtual
++inet_interfaces = all
+
+#sennò impazzisce se non vi è un nome valido
++myhostname = inuvolo.ovh
+
+
+
