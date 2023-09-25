@@ -5,13 +5,8 @@ systemctl start lxc.service
 systemctl enable lxc.service
 systemctl enable lxd
 systemctl start lxd
-```
-
-
-```
 lxd init --minimal
-``` 
-#how to run this in auto ?
+```
 
 all default are ok, we just do not care about ipv6 at this moment
 
@@ -20,7 +15,9 @@ all default are ok, we just do not care about ipv6 at this moment
 the default of the firewall are BROKEN!
 
 #we only run php so is ok, but in theory we should use another one where the machine are more isolated
-```firewall-cmd --permanent --zone=trusted --add-interface=lxdbr0```
+```
+firewall-cmd --permanent --zone=trusted --add-interface=lxdbr0
+```
 #this specific operation REQUIRES a full restart, not just a normal reload
 ```firewall-cmd --list-all-zones```
 
@@ -35,8 +32,11 @@ the default of the firewall are BROKEN!
 
 #execute inside the container
 
-`lxc exec container2 bash`
+``
+lxc exec container2 bash
+`
 
+install vim in container
 
 
 # additional link
