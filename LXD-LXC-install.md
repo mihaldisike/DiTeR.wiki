@@ -19,22 +19,27 @@ the default of the firewall are BROKEN!
 firewall-cmd --permanent --zone=trusted --add-interface=lxdbr0
 ```
 #this specific operation REQUIRES a full restart, not just a normal reload
-```firewall-cmd --list-all-zones```
+```
+firewall-cmd --list-all-zones
+```
 
 
 #show available image
-
-`lxc image list images: | grep -i 'opensuse' | grep x86_64 | grep CONTAINER`
+```
+lxc image list images: | grep -i 'opensuse' | grep x86_64 | grep CONTAINER
+```
 
 #we base on the current 15.5 
 
-`lxc launch images:c85bf2a77569 container2`
+```
+lxc launch images:c85bf2a77569 container2
+```
 
 #execute inside the container
 
-``
+```
 lxc exec container2 bash
-`
+```
 
 install vim in container
 
