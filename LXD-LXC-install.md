@@ -48,7 +48,7 @@ install vim in container
 #### confirm is enought to use the trusted zone
 https://discuss.linuxcontainers.org/t/setup-bridge-networking-with-firewalld/14952
 
-#additional postfix
+# additional postfix
 ```
 zypper -n in postfix lmdb
 postmap relay
