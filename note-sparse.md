@@ -44,4 +44,5 @@ nel server invece cambiare
 +myhostname = inuvolo.ovh
 
 
-
+# LXC get ip
+lxc info
