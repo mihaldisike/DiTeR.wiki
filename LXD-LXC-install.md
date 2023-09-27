@@ -38,7 +38,8 @@ lxc launch images:c85bf2a77569 container2
 #execute inside the container
 
 ```
-lxc exec container2 bash
+lxc exec $containername-dominio bash
+lxc exec $containername-dominio -- zypper -n in vim
 ```
 
 install vim in container
@@ -60,3 +61,10 @@ postfix enbale
 
 remember to allow to trust mynetwork
 remember inet interfaces all
+
+DiTer will save all important information  into database and then reuse when need
+get 
+
+```
+lxc exec $containername-dominio -- hostname -I
+```
