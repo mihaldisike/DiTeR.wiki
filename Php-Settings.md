@@ -15,7 +15,7 @@ index index.php;
 then create the php settings for every environment. 
 ```ini
 cat << EOF > percorsoconatiner/etc/php8/fpm/php-fpm.d/www.conf 
-[9002]
+[9000]
 
 user = wwwrun
 group = www
