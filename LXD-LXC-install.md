@@ -6,6 +6,7 @@ systemctl enable lxc.service
 systemctl enable lxd
 systemctl start lxd
 lxd init --minimal
+#
 ```
 
 all default are ok, we just do not care about ipv6 at this moment
